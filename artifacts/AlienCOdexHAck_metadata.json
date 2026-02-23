@@ -1,0 +1,73 @@
+{
+	"compiler": {
+		"version": "0.5.13+commit.5b0b510c"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_target",
+						"type": "address"
+					}
+				],
+				"payable": false,
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"constant": false,
+				"inputs": [],
+				"name": "attack",
+				"outputs": [],
+				"payable": false,
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"methods": {}
+		},
+		"userdoc": {
+			"methods": {}
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"z_level_scripts/AlienCodexScript.sol": "AlienCOdexHAck"
+		},
+		"evmVersion": "petersburg",
+		"libraries": {},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"https://github.com/OpenZeppelin/ethernaut/blob/master/contracts/src/helpers/Ownable-05.sol": {
+			"keccak256": "0x70a86a5745daee7aee825ad9ee00b36c8dd437226fbd2f76540ef611976d54f0",
+			"urls": [
+				"bzz-raw://90abb912644e375f627ab63ae9ec91ab1779b0b5f87ac17f308da44da99a5249",
+				"dweb:/ipfs/QmURy3o3pbax3uiJiLA4mcxYwH2mYSWH23hHCThbnAV3Ci"
+			]
+		},
+		"z_level_scripts/AlienCodexScript.sol": {
+			"keccak256": "0x9bb9d83eff48a9d3b16600a1801c2112511adc0fc65cfd163509fe3bb789e016",
+			"urls": [
+				"bzz-raw://2d2e47f0e6559120ee1cfc13a8acef53c6e93386623cca8d5510af14405b8f94",
+				"dweb:/ipfs/QmW61JQbD2bzpPwTxgbMKBiMyPrWNAC6YiagA84gzGcSiY"
+			]
+		},
+		"z_levels/AlienCodex.sol": {
+			"keccak256": "0xfa44e0009293c484b6a7205571a5732fe2a1f172d072ff99ee00ef1649ebe8c5",
+			"urls": [
+				"bzz-raw://a3ef1755642ac73ff674677335dd3b6125558ed7f8957d696cc45a43581db7a2",
+				"dweb:/ipfs/QmfJT1tnbFrPWNoZt5NqrPUfpPuE14LRVkqFHUv7pKRJVX"
+			]
+		}
+	},
+	"version": 1
+}

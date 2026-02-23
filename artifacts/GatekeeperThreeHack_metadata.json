@@ -1,0 +1,108 @@
+{
+	"compiler": {
+		"version": "0.8.33+commit.64118f21"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_target",
+						"type": "address"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "attack1",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "password",
+						"type": "uint256"
+					}
+				],
+				"name": "attack2",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_password",
+						"type": "uint256"
+					}
+				],
+				"name": "checkPassword",
+				"outputs": [
+					{
+						"internalType": "bytes",
+						"name": "",
+						"type": "bytes"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"z_level_scripts/GatekeeperThree.s.sol": "GatekeeperThreeHack"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"z_level_scripts/GatekeeperThree.s.sol": {
+			"keccak256": "0xa409db974218e63010efd1efed57de0065aab4922fcee24cdee85a3ac5ffc358",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7f4bfb836b3bada6fc2ecd340c1d67251d9500b18254676df21222c0b9ea4bd7",
+				"dweb:/ipfs/QmdGQUosmVbsCJzdJuC7QH5FZiL694QusAQCYXSjfgZtFM"
+			]
+		},
+		"z_levels/GatekeeperThree.sol": {
+			"keccak256": "0x3fdb9a1ccfabfbe69cb9ae8600175fcc3f1ee15acd107a5d66964c87c7064bda",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c9270b645d95a93b42eedbf3e6ee1a95c0444ac84610d64e2d8863715fb876e4",
+				"dweb:/ipfs/QmXhVdGjZe4RKbBdwe5gAx8XcLkNmTz7dLV1fbqx1Jk1J6"
+			]
+		}
+	},
+	"version": 1
+}

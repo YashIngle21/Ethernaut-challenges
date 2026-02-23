@@ -1,0 +1,85 @@
+{
+	"compiler": {
+		"version": "0.6.12+commit.27d51765"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_target",
+						"type": "address"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "attack",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getTreasury",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"z_level_scripts/HigherOrderScript.s.sol": "HigherOrderHack"
+		},
+		"evmVersion": "istanbul",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"z_level_scripts/HigherOrderScript.s.sol": {
+			"keccak256": "0x7e5698334a04cb3ff8bbbc209ce18884e399263e359e46bffedd514624e68499",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://251a430583ac1d611e84cb732cc2f1370e8f2f341d3dedafcf6d4d57b6fbd1f8",
+				"dweb:/ipfs/QmSKYNJvvb93MoEGfSRmhtRxaLeK9RYM997wRNZHEYwBfN"
+			]
+		},
+		"z_levels/HigherOrder.sol": {
+			"keccak256": "0x2d2c576af078f5eccaab245d4214e48aa854d5c1e190ef964857dbafe9e97eab",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://9bfc54ddb838a70d0af730810435259f101ca470c464a923f5c86615f0518862",
+				"dweb:/ipfs/QmckNGX8NihuTc24QERumDsBaejaAPAbRtZ25MM8XWsu6i"
+			]
+		}
+	},
+	"version": 1
+}
